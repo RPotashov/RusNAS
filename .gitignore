@@ -1,0 +1,10 @@
+*.pem
+*.key
+*.pfx
+*.p12
+*.log
+.env
+.env.*
+ACCESS_TOKEN.txt
+TLS_PIN.txt
+PrivateSPIBackup/
